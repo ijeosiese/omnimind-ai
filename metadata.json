@@ -1,0 +1,8 @@
+{
+  "name": "OmniMind AI",
+  "description": "The ultimate AI super-app for personal organization, study assistance, creative writing, fitness coaching, and professional service booking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
